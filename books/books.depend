@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1764019153 source:c:\users\sds info\documents\c\books\main.cpp
+	<iostream>
+	<string>
+	<winsock2.h>
+
